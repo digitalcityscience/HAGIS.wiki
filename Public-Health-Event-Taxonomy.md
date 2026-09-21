@@ -1,0 +1,1 @@
+Taxonomy terms for public health event type.
