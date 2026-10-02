@@ -6,7 +6,7 @@ _How research requirements become shared event fields, a public-health extension
 
 ## From research to a data model
 
-Our research started with a practical question: **which information do people need to find and understand public-health events, offers, and services?** We reviewed existing health-information platforms, public-health guidance, and the requirements of the Healthy Neighbourhoods 2.0 project.[^1]
+Our research started with a practical question: **which information do people need to find and understand public-health events, offers, and services?** We reviewed existing health-information platforms, public-health guidance, and the requirements of the Healthy Neighbourhoods 2.0 project.[1]
 
 After identifying the required information, we divided it into three layers:
 
