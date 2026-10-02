@@ -360,16 +360,16 @@ Terms:
 
 ## Sources, citation, and licence
 
-The category system was developed for Healthy Neighbourhoods 2.0. Categories were largely adopted from the named platforms and publications, sometimes with minor wording changes that preserve their meaning. Additional categories were developed within the project. Mein Großlohe served as the principal reference.[^1][^2]
+The category system was developed for Healthy Neighbourhoods 2.0. Categories were largely adopted from the named platforms and publications, sometimes with minor wording changes that preserve their meaning. Additional categories were developed within the project. Mein Großlohe served as the principal reference [1, 2].
 
 Additional research sources are:
 
-- Gesund in München, City of Munich[^3]
-- GuterPlan.info, Landkreis Breisgau-Hochschwarzwald and City of Freiburg[^4]
-- gesundesWND, Landkreis Sankt Wendel[^5]
-- Borutta et al. (2021), “Entwicklung und Implementierung quartiersbezogener Interventionen,” in _Gesunde Quartiere_, pp. 233–264[^6]
-- _Leitfaden Prävention_, GKV-Spitzenverband, version dated 17 December 2025[^7]
-- Hamburgische Arbeitsgemeinschaft für Gesundheitsförderung e.V.[^8]
+- Gesund in München, City of Munich [3]
+- GuterPlan.info, Landkreis Breisgau-Hochschwarzwald and City of Freiburg [4]
+- gesundesWND, Landkreis Sankt Wendel [5]
+- Borutta et al. (2021), “Entwicklung und Implementierung quartiersbezogener Interventionen,” in _Gesunde Quartiere_, pp. 233–264 [6]
+- _Leitfaden Prävention_, GKV-Spitzenverband, version dated 17 December 2025 [7]
+- Hamburgische Arbeitsgemeinschaft für Gesundheitsförderung e.V. [8]
 
 ### Preferred citation
 
