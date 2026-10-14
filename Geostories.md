@@ -1,3 +1,5 @@
+# How to create and publish a GeoStory
+
 [User-guide home](README.md) · [Configure a Campaign](campaigns.md) · [Prepare layers and styles](geodata.md) · [Publishing rules](publishing.md) · [Create Events](events.md)
 
 ## Before you start
