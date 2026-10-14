@@ -1,5 +1,3 @@
-# How to create and publish a GeoStory
-
 [User-guide home](README.md) · [Configure a Campaign](campaigns.md) · [Prepare layers and styles](geodata.md) · [Publishing rules](publishing.md) · [Create Events](events.md)
 
 ## Before you start
@@ -57,7 +55,3 @@ If the desired layer or style is missing, do not create a substitute in the stor
 
 - `images/geostory-editor.png`: main GeoStory fields and content editor.
 - `images/geostory-layers.png`: layer inline with Layer, Style assignment, and Display order.
-
-/
-
-[https://cloud.hcu-hamburg.de/nextcloud/f/86594123](https://cloud.hcu-hamburg.de/nextcloud/f/86594123 (preview))
