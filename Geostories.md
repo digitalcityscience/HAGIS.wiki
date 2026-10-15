@@ -33,10 +33,10 @@ The UUID, storage alias, created timestamp, and updated timestamp are system-man
 
 Use the **GeoStory Layers** inline at the bottom of the story form.
 
-| Inline field     | Mea
-<img width="1901" height="897" alt="Figure7_v2 (1)" src="https://github.com/user-attachments/assets/d874c366-f1e6-45f0-9fc9-bfdc75ac60e2" />
-<img width="1901" height="897" alt="Figure7_v2 (1)" src="https://github.com/user-attachments/assets/0b5fc1ab-1529-46bb-9bc1-0d2cb0fc7783" />
-ning                                              | How to fill it                                                                                                                     |
+<img width="1901" height="697" alt="Figure7_v2 (1)" src="https://github.com/user-attachments/assets/cc689f6c-96f7-4cfb-85d3-46b54e28221e" />
+
+
+| Inline field     | Meaning                                              | How to fill it                                                                                                                     |
 |------------------|------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
 | Layer            | Map dataset shown with the story.                    | Choose a synchronized Published + Public layer. Each layer can be added only once per story.                                       |
 | Style assignment | Exact layer/style link to use.                       | Leave blank to use the layer's active default; select an assignment to pin a specific style. It must belong to the selected layer. |
@@ -55,6 +55,5 @@ If the desired layer or style is missing, do not create a substitute in the stor
 - Publish the story only when it is ready for its audience.
 
 ## Suggested screenshots
-
 - `images/geostory-editor.png`: main GeoStory fields and content editor.
 - `images/geostory-layers.png`: layer inline with Layer, Style assignment, and Display order.
