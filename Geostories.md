@@ -29,8 +29,6 @@ You need a Campaign, an author account, and any map layers you plan to use. Laye
 
 The UUID, storage alias, created timestamp, and updated timestamp are system-managed.
 
-![alt](url)
-
 ## Add map layers
 
 Use the **GeoStory Layers** inline at the bottom of the story form.
