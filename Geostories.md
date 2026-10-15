@@ -13,7 +13,9 @@ You need a Campaign, an author account, and any map layers you plan to use. Laye
 5. Save, reopen, and review the rendered content.
 6. Change Status to **Published** only after the campaign and media visibility are correct.
 
-## GeoStory fields
+## GeoStory Content Editor
+
+<img width="1901" height="497" alt="Figure7_v2 (1)" src="https://github.com/user-attachments/assets/cc689f6c-96f7-4cfb-85d3-46b54e28221e" />
 
 | Field                                  | Meaning                                            | How to fill it                                                                                                                |
 |----------------------------------------|----------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|
@@ -32,9 +34,6 @@ The UUID, storage alias, created timestamp, and updated timestamp are system-man
 ## Add map layers
 
 Use the **GeoStory Layers** inline at the bottom of the story form.
-
-<img width="1901" height="497" alt="Figure7_v2 (1)" src="https://github.com/user-attachments/assets/cc689f6c-96f7-4cfb-85d3-46b54e28221e" />
-
 
 | Inline field     | Meaning                                              | How to fill it                                                                                                                     |
 |------------------|------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
