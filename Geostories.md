@@ -44,6 +44,8 @@ Use the **GeoStory Layers** inline at the bottom of the story form.
 | Display order    | Drawing/list order.                                  | Use `0`, `1`, `2`, and so on. Lower values come first. New rows may auto-increment.                                                |
 | Delete           | Removes this relationship, not the underlying layer. | Enable only when the story should stop using the layer.                                                                            |
 
+<img width="1346" height="633" alt="Figure_Styles_1" src="https://github.com/user-attachments/assets/b96704c2-ac85-4bfb-97db-192471e514b2" />
+
 If the desired layer or style is missing, do not create a substitute in the story. Fix the source configuration in [geodata administration](geodata.md), then return to the story.
 
 ## Publishing checks
