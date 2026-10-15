@@ -33,7 +33,7 @@ The UUID, storage alias, created timestamp, and updated timestamp are system-man
 
 Use the **GeoStory Layers** inline at the bottom of the story form.
 
-<img width="1901" height="697" alt="Figure7_v2 (1)" src="https://github.com/user-attachments/assets/cc689f6c-96f7-4cfb-85d3-46b54e28221e" />
+<img width="1901" height="497" alt="Figure7_v2 (1)" src="https://github.com/user-attachments/assets/cc689f6c-96f7-4cfb-85d3-46b54e28221e" />
 
 
 | Inline field     | Meaning                                              | How to fill it                                                                                                                     |
