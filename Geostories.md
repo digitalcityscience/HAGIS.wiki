@@ -1,7 +1,5 @@
 # How to create and publish a GeoStory
 
-[User-guide home](README.md) · [Configure a Campaign](campaigns.md) · [Prepare layers and styles](geodata.md) · [Publishing rules](publishing.md) · [Create Events](events.md)
-
 ## Before you start
 
 You need a Campaign, an author account, and any map layers you plan to use. Layers must already be synchronized from GeoServer and marked **Published** and **Public**. If the story needs a particular appearance, create and assign the style first: [How to prepare geodata, styles, and sprites](geodata.md).
@@ -31,11 +29,16 @@ You need a Campaign, an author account, and any map layers you plan to use. Laye
 
 The UUID, storage alias, created timestamp, and updated timestamp are system-managed.
 
+![alt](url)
+
 ## Add map layers
 
 Use the **GeoStory Layers** inline at the bottom of the story form.
 
-| Inline field     | Meaning                                              | How to fill it                                                                                                                     |
+| Inline field     | Mea
+<img width="1901" height="897" alt="Figure7_v2 (1)" src="https://github.com/user-attachments/assets/d874c366-f1e6-45f0-9fc9-bfdc75ac60e2" />
+<img width="1901" height="897" alt="Figure7_v2 (1)" src="https://github.com/user-attachments/assets/0b5fc1ab-1529-46bb-9bc1-0d2cb0fc7783" />
+ning                                              | How to fill it                                                                                                                     |
 |------------------|------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
 | Layer            | Map dataset shown with the story.                    | Choose a synchronized Published + Public layer. Each layer can be added only once per story.                                       |
 | Style assignment | Exact layer/style link to use.                       | Leave blank to use the layer's active default; select an assignment to pin a specific style. It must belong to the selected layer. |
