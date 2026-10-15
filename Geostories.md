@@ -19,7 +19,9 @@ The GeoStory Editor consists of several fields that you can fill in.
 
 <img width="1901" height="497" alt="Figure7_v2 (1)" src="https://github.com/user-attachments/assets/cc689f6c-96f7-4cfb-85d3-46b54e28221e" />
 
+
 Figure 1. No-code user interface and elements of a Geostory development process within HAGIS (source: own illustration based on a screenshot of HAGIS)
+
 
 | Field                                  | Meaning                                            | How to fill it                                                                                                                |
 |----------------------------------------|----------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|
