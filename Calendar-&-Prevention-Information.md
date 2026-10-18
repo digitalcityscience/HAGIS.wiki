@@ -1,8 +1,8 @@
 # How to create Events and Event Series
 
-[User-guide home](README.md) · [Configure a Campaign](campaigns.md) · [Prepare map layers](geodata.md) · [Event taxonomy](event-taxonomy.md) · [Publishing rules](publishing.md)
-
 Use an **Event** for one occurrence. Use an **Event Series** when occurrences share content or follow a recurrence rule.
+
+<img width="619" height="237" alt="Bildschirmfoto 2026-10-18 um 11 49 01" src="https://github.com/user-attachments/assets/75dc2382-15a9-4deb-a978-096943a327c8" />
 
 ## Create a single Event
 
@@ -36,6 +36,8 @@ Open **Events → Events → Add Event**.
 | Organizer | Responsible user. |
 | Status | Draft, Published, or Cancelled. |
 | Visibility | Legacy display field. Authorization is determined by Campaign visibility. |
+
+<img width="1358" height="518" alt="Bildschirmfoto 2026-10-18 um 11 51 14" src="https://github.com/user-attachments/assets/e1967467-83e8-4857-8bd7-02dafcc12464" />
 
 ### Location-mode rules
 
