@@ -4,11 +4,17 @@ Use an **Event** for one occurrence. Use an **Event Series** when occurrences sh
 
 <img width="619" height="237" alt="Bildschirmfoto 2026-10-18 um 11 49 01" src="https://github.com/user-attachments/assets/75dc2382-15a9-4deb-a978-096943a327c8" />
 
+_Figure 1: Event section in the Django administration interface_
+
 ## Create a single Event
 
 Open **Events → Events → Add Event**.
 
-<img width="1358" height="518" alt="Bildschirmfoto 2026-10-18 um 11 51 14" src="https://github.com/user-attachments/assets/e1967467-83e8-4857-8bd7-02dafcc12464" />
+<img width="1058" height="518" alt="Bildschirmfoto 2026-10-18 um 11 51 14" src="https://github.com/user-attachments/assets/e1967467-83e8-4857-8bd7-02dafcc12464" />
+
+_Figure 2: Fields in the “Add Event” form._
+
+## Fields in the Event Editor
 
 | Field | Meaning and guidance |
 |---|---|
@@ -50,13 +56,17 @@ Open **Events → Events → Add Event**.
 
 In the **Event Layers** inline, choose a synchronized Published + Public layer and set Display order. A layer can appear only once per Event. Unlike GeoStories, an Event layer does not pin a style assignment; it uses the layer's configured/default styling. 
 
-<img width="1358" height="518" alt="Bildschirmfoto 2026-10-18 um 11 57 13" src="https://github.com/user-attachments/assets/55094cc3-e331-42f5-9e17-9ced3b9cd33f" />
+<img width="1358" height="280" alt="Bildschirmfoto 2026-10-18 um 11 59 25" src="https://github.com/user-attachments/assets/47be6104-d108-4c51-8584-688a974e2e20" />
+
+_Figure 3: Event Layer Section_
 
 ## Create an Event Series
 
 Open **Events → Event Series → Add Event Series**.
 
 <img width="1358" height="518" alt="Bildschirmfoto 2026-10-18 um 11 55 10" src="https://github.com/user-attachments/assets/ba34ae02-b1d8-48f9-8510-d65a1ae62a43" />
+
+_Figure 4: Event Layer Section_
 
 | Field | Meaning and guidance |
 |---|---|
@@ -84,6 +94,8 @@ Open **Events → Event Series → Add Event Series**.
 Manual Batch must not contain recurrence type, end date, occurrence count, weekday, or monthly-rule values. For Recurring, choose exactly one stopping condition: End date or Occurrence count.
 
 <img width="1358" height="518" alt="Bildschirmfoto 2026-10-18 um 11 57 13" src="https://github.com/user-attachments/assets/55094cc3-e331-42f5-9e17-9ced3b9cd33f" />
+
+_Figure 5: Recurrence Section in the Event Series Editor_
 
 ## Publishing checks
 
