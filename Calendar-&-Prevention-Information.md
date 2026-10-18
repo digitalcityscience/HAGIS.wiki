@@ -12,7 +12,7 @@ Open **Events → Events → Add Event**.
 
 <img width="1058" height="518" alt="Bildschirmfoto 2026-10-18 um 11 51 14" src="https://github.com/user-attachments/assets/e1967467-83e8-4857-8bd7-02dafcc12464" />
 
-_Figure 2: Fields in the “Add Event” form._
+_Figure 2: Fields in the “Add Event” form_
 
 ## Fields in the Event Editor
 
@@ -106,10 +106,3 @@ _Figure 5: Recurrence Section in the Event Series Editor_
 - Test public URLs and public contact details.
 - Verify referenced map layers load.
 - Use Cancelled rather than deleting an occurrence users may already know about.
-
-## Suggested screenshots
-
-- `images/event-editor.png`: Event identity, schedule, status, and location mode.
-- `images/event-location-contact.png`: location and provider/contact sections using test data.
-- `images/event-series-recurrence.png`: recurring Series rule fields.
-- `images/event-layers.png`: Event Layer inline.
