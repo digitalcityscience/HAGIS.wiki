@@ -8,6 +8,8 @@ Use an **Event** for one occurrence. Use an **Event Series** when occurrences sh
 
 Open **Events → Events → Add Event**.
 
+<img width="1358" height="518" alt="Bildschirmfoto 2026-10-18 um 11 51 14" src="https://github.com/user-attachments/assets/e1967467-83e8-4857-8bd7-02dafcc12464" />
+
 | Field | Meaning and guidance |
 |---|---|
 | Campaign | Owning campaign and authoritative visibility boundary. |
@@ -37,8 +39,6 @@ Open **Events → Events → Add Event**.
 | Status | Draft, Published, or Cancelled. |
 | Visibility | Legacy display field. Authorization is determined by Campaign visibility. |
 
-<img width="1358" height="518" alt="Bildschirmfoto 2026-10-18 um 11 51 14" src="https://github.com/user-attachments/assets/e1967467-83e8-4857-8bd7-02dafcc12464" />
-
 ### Location-mode rules
 
 - **Physical:** requires a map point.
@@ -48,11 +48,15 @@ Open **Events → Events → Add Event**.
 
 ## Add map layers
 
-In the **Event Layers** inline, choose a synchronized Published + Public layer and set Display order. A layer can appear only once per Event. Unlike GeoStories, an Event layer does not pin a style assignment; it uses the layer's configured/default styling. See [Prepare geodata, styles, and sprites](geodata.md).
+In the **Event Layers** inline, choose a synchronized Published + Public layer and set Display order. A layer can appear only once per Event. Unlike GeoStories, an Event layer does not pin a style assignment; it uses the layer's configured/default styling. 
+
+<img width="1358" height="518" alt="Bildschirmfoto 2026-10-18 um 11 57 13" src="https://github.com/user-attachments/assets/55094cc3-e331-42f5-9e17-9ced3b9cd33f" />
 
 ## Create an Event Series
 
 Open **Events → Event Series → Add Event Series**.
+
+<img width="1358" height="518" alt="Bildschirmfoto 2026-10-18 um 11 55 10" src="https://github.com/user-attachments/assets/ba34ae02-b1d8-48f9-8510-d65a1ae62a43" />
 
 | Field | Meaning and guidance |
 |---|---|
@@ -78,6 +82,8 @@ Open **Events → Event Series → Add Event Series**.
 | Notes | Internal/editorial notes about the series. |
 
 Manual Batch must not contain recurrence type, end date, occurrence count, weekday, or monthly-rule values. For Recurring, choose exactly one stopping condition: End date or Occurrence count.
+
+<img width="1358" height="518" alt="Bildschirmfoto 2026-10-18 um 11 57 13" src="https://github.com/user-attachments/assets/55094cc3-e331-42f5-9e17-9ced3b9cd33f" />
 
 ## Publishing checks
 
