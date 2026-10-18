@@ -2,7 +2,7 @@
 
 ## Before you start
 
-You need a Campaign, an author account, and any map layers you plan to use. Layers must already be synchronized from GeoServer and marked **Published** and **Public**. If the story needs a particular appearance, create and assign the style first: [How to prepare geodata, styles, and sprites](geodata.md).
+You need a Campaign, an author account, and any map layers you plan to use. Layers must already be synchronized from GeoServer and marked **Published** and **Public**. If the story needs a particular appearance, create and assign the style first.
 
 ## Create the story
 
@@ -19,9 +19,9 @@ The GeoStory Editor consists of several fields that you can fill in.
 
 <img width="1901" height="497" alt="Figure7_v2 (1)" src="https://github.com/user-attachments/assets/cc689f6c-96f7-4cfb-85d3-46b54e28221e" />
 
+_Figure 1. No-code user interface and elements of a Geostory development process within HAGIS (source: own illustration based on a screenshot of HAGIS)_
 
-Figure 1. No-code user interface and elements of a Geostory development process within HAGIS (source: own illustration based on a screenshot of HAGIS)
-
+## Fields in the GeoStory Editor Interface
 
 | Field                                  | Meaning                                            | How to fill it                                                                                                                |
 |----------------------------------------|----------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|
@@ -50,6 +50,8 @@ Use the **GeoStory Layers** inline at the bottom of the story form.
 
 <img width="1346" height="433" alt="Figure_Styles_1" src="https://github.com/user-attachments/assets/b96704c2-ac85-4bfb-97db-192471e514b2" />
 
+_Figure 2: "Add Layer" Section in the GeoStory Editor_
+
 If the desired layer or style is missing, do not create a substitute in the story. Fix the source configuration in [geodata administration](geodata.md), then return to the story.
 
 ## Publishing checks
@@ -60,7 +62,3 @@ If the desired layer or style is missing, do not create a substitute in the stor
 - Verify every map layer loads and the intended default or pinned style is applied.
 - Check layer order, especially when opaque polygon/raster layers could cover other layers.
 - Publish the story only when it is ready for its audience.
-
-## Suggested screenshots
-- `images/geostory-editor.png`: main GeoStory fields and content editor.
-- `images/geostory-layers.png`: layer inline with Layer, Style assignment, and Display order.
