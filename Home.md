@@ -21,7 +21,7 @@ This wiki acts as a guide and manual for users of HAGIS.
 - **[WebGIS](WebGIS)**: Learn how to use the web GIS to visualize and explore small-scale health and social data.
 - **[GeoStories](Geostories)**: Find out how to use GeoStories to geocontextualize data and convey complex relationships.
 - **[Calendar & Prevention Information](Calendar-&-Prevention-Information)**: Learn how health promotion and prevention services are presented in a bundled, map-based overview. This feature uses dummy data and is used for demonstration and testing purposes.
-- **[Public Health Event Taxonomy](Public-Health-Event-Taxonomy)**: Get an overview of the taxonomy used to structure and categorize public health events and prevention services.
+- **[Public Health Event Taxonomy](Public-Health-Event-Taxonomy)**: Get an overview of the taxonomy used to structure and categorize public health events and health promotion and prevention services.
 
 ## Getting started
 
