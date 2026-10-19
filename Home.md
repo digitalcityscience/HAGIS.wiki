@@ -1,10 +1,8 @@
 # Welcome to the HAGIS Wiki
 
-This page is currently under construction and will be updated until 21 October 2026. Thank you for your understanding.
-
 ## About HAGIS
 
-In the “Gesunde Quartiere 2.0” project at HafenCity University in the Urban Development and Quantitative Methods of Urban and Regional Research working group, the digital prototype HAGIS was developed with the support of Digital City Science (Prof. Dr. Jörg Noennig). HAGIS stands for Hamburg Health Information System.
+In the “Gesunde Quartiere 2.0” project (grant nr. 01VSF22038; G-BA Innovation Fund) at HafenCity University in the Urban Development and Quantitative Methods of Urban and Regional Research working group, the digital prototype HAGIS was developed with the support of Digital City Science (Prof. Dr. Jörg Noennig). HAGIS stands for Hamburg Health Information System.
 
 The system integrates three features:
 
