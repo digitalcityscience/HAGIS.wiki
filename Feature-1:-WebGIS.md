@@ -8,42 +8,42 @@ To provide your own geodata, first obtain approval from the platform administrat
 ## Add layers to the map
 
 1. Open the [WebGIS](https://gq2.dcs.hcu-hamburg.de/).
-2. Open the data catalogue on the left, labelled “Datenspeicher” in the German interface.
+2. Open the data catalogue on the left, labelled “Datastores” in the English interface.
 3. Expand the relevant GeoServer section and select a dataset or layer group.
-4. Click “Zur Karte hinzufügen” to add an individual layer, or “Gruppe zur Karte hinzufügen” to add a prepared group of layers.
+4. Click “Add to map” to add an individual layer, or “Add group to map” to add a prepared group of layers.
 5. Review the result in the map. Add other datasets as needed to view different topics together.
 
-The instructions below use the German interface labels shown in the current screenshots. A language selector is available in the top-right corner.
+The instructions below use the English interface labels. A language selector is available in the top-right corner.
 
 ## WebGIS interface
 
-<img width="1710" height="472" alt="Bildschirmfoto 2026-10-21 um 11 55 07" src="https://github.com/user-attachments/assets/a063be97-f506-4125-997e-bd40e1ffd169" />
+<img width="1710" height="472" alt="Screenshot 2026-10-21 at 11 55 07" src="https://github.com/user-attachments/assets/a063be97-f506-4125-997e-bd40e1ffd169" />
 
 _Figure 1: WebGIS Interface (Source: HAGIS Screenshot)_
 
 | Element | Purpose | How to use it |
 |---------|---------|---------------|
-| Datenspeicher | Catalogue of available layers and layer groups, organised by GeoServer section. | Expand a section and review the available entries. |
+| Datastores | Catalogue of available layers and layer groups, organised by GeoServer section. | Expand a section and review the available entries. |
 | Dataset entry | Information about an individual layer or a prepared group. | Review the title, data type, tags, and description where available. Groups also show their number of layers. |
-| Zur Karte hinzufügen | Adds an existing individual layer to the current map. | Select the dataset you want to display. This does not upload new data. |
-| Gruppe zur Karte hinzufügen | Adds a prepared collection of layers to the current map. | Select a group to display its layers together. |
+| Add to map | Adds an existing individual layer to the current map. | Select the dataset you want to display. This does not upload new data. |
+| Add group to map | Adds a prepared collection of layers to the current map. | Select a group to display its layers together. |
 | Map | Main display area for the selected geodata. | Review the selected datasets in their spatial context. |
-| Ebenen | Entry point to the map's layer panel on the right. | Open it to access the layer panel. |
-| Werkzeugkasten | Panel containing drawing and buffer tools. | Expand the tool you want to use. |
+| Layers | Entry point to the map's layer panel on the right. | Open it to access the layer panel. |
+| Toolbox | Panel containing drawing and buffer tools. | Expand the tool you want to use. |
 
 ## Use drawing and buffer tools
 
-1. Open “Zeichnen” in the “Werkzeugkasten” panel on the right.
+1. Open “Draw” in the “Toolbox” panel on the right.
 2. Select a geometry mode: “Point”, “Line”, or “Polygon”.
-3. Click “Zeichnen starten” and draw the geometry on the map.
+3. Click “Start Drawing” and draw the geometry on the map.
 
-A separate “Puffer” section provides access to the buffer tool and its available settings. Drawing a geometry is not the same as publishing a new GeoServer layer.
+A separate “Buffer” section provides access to the buffer tool and its available settings. Drawing a geometry is not the same as publishing a new GeoServer layer.
 
 ## Provide your own geodata
 
 **Approval** from the platform administration is required before independently adding new geodata. The administration normally configures the GeoServer connection once; the required access and permissions must be agreed before you begin.
 
-<img width="610" height="278" alt="Bildschirmfoto 2026-10-21 um 11 58 13" src="https://github.com/user-attachments/assets/6a3b0153-cffb-4ec0-a0f0-afe71849d583" />
+<img width="610" height="278" alt="Screenshot 2026-10-21 at 11 58 13" src="https://github.com/user-attachments/assets/6a3b0153-cffb-4ec0-a0f0-afe71849d583" />
 
 _Figure 2: Django administration section for Geodata (Source: HAGIS Screenshot)_
 
