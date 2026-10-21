@@ -33,7 +33,7 @@ _Figure 1: WebGIS Interface (Source: HAGIS Screenshot)_
 
 ## Use drawing and buffer tools
 
-1. Open “Zeichnen” in the “Werkzeugkasten” panel.
+1. Open “Zeichnen” in the “Werkzeugkasten” panel on the right.
 2. Select a geometry mode: “Point”, “Line”, or “Polygon”.
 3. Click “Zeichnen starten” and draw the geometry on the map.
 
