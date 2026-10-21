@@ -17,7 +17,7 @@ The instructions below use the German interface labels shown in the current scre
 
 ## WebGIS interface
 
-<img width="1710" height="672" alt="Bildschirmfoto 2026-10-21 um 11 55 07" src="https://github.com/user-attachments/assets/a063be97-f506-4125-997e-bd40e1ffd169" />
+<img width="1710" height="472" alt="Bildschirmfoto 2026-10-21 um 11 55 07" src="https://github.com/user-attachments/assets/a063be97-f506-4125-997e-bd40e1ffd169" />
 
 _Figure 1: WebGIS Interface (Source: HAGIS Screenshot)_
 
