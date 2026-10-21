@@ -4,8 +4,7 @@
 
 The WebGIS uses TOSCA-2 to display geodata provided through GeoServer. You can add available layers and layer groups to the map from the data catalogue. Adding an existing layer to your map is different from uploading or publishing a new dataset.
 
-To provide your own geodata, first obtain approval from the platform administration and arrange the required access and permissions. Follow the preparation workflow in [geodata administration](geodata.md).
-
+To provide your own geodata, first obtain approval from the platform administration and arrange the required access and permissions.
 ## Add layers to the map
 
 1. Open the [WebGIS](https://gq2.dcs.hcu-hamburg.de/).
@@ -17,6 +16,10 @@ To provide your own geodata, first obtain approval from the platform administrat
 The instructions below use the German interface labels shown in the current screenshots. A language selector is available in the top-right corner.
 
 ## WebGIS interface
+
+<img width="1710" height="672" alt="Bildschirmfoto 2026-10-21 um 11 55 07" src="https://github.com/user-attachments/assets/a063be97-f506-4125-997e-bd40e1ffd169" />
+
+_Figure 1: WebGIS Interface (Source: HAGIS Screenshot)_
 
 | Element | Purpose | How to use it |
 |---------|---------|---------------|
@@ -39,6 +42,10 @@ A separate “Puffer” section provides access to the buffer tool and its avail
 ## Provide your own geodata
 
 **Approval** from the platform administration is required before independently adding new geodata. The administration normally configures the GeoServer connection once; the required access and permissions must be agreed before you begin.
+
+<img width="610" height="278" alt="Bildschirmfoto 2026-10-21 um 11 58 13" src="https://github.com/user-attachments/assets/6a3b0153-cffb-4ec0-a0f0-afe71849d583" />
+
+Figure 2: Django administration panel for Geodata (Source: HAGIS Screenshot)
 
 1. Prepare and publish the workspace, store, and layer in GeoServer.
 2. In the Django administration, open the configured connection under “Geodata Providers” and run the available synchronisation action. Synchronise workspaces before relying on their layers.
