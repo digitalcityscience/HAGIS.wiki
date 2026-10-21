@@ -45,7 +45,7 @@ A separate “Puffer” section provides access to the buffer tool and its avail
 
 <img width="610" height="278" alt="Bildschirmfoto 2026-10-21 um 11 58 13" src="https://github.com/user-attachments/assets/6a3b0153-cffb-4ec0-a0f0-afe71849d583" />
 
-Figure 2: Django administration panel for Geodata (Source: HAGIS Screenshot)
+_Figure 2: Django administration section for Geodata (Source: HAGIS Screenshot)_
 
 1. Prepare and publish the workspace, store, and layer in GeoServer.
 2. In the Django administration, open the configured connection under “Geodata Providers” and run the available synchronisation action. Synchronise workspaces before relying on their layers.
