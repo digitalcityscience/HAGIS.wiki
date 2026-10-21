@@ -8,9 +8,9 @@ In the “Gesunde Quartiere 2.0” project (grant nr. 01VSF22038; G-BA Innovatio
 
 The system integrates three features:
 
-1. **WebGIS** — a WebGIS for visualizing small-scale health and social data.
-2. **GeoStories** — a Geostories feature for geocontextualizing and linking complex relationships.
-3. **Calendar & Prevention Information** — a map-based feature that makes it possible to present health promotion and prevention services in a bundled manner (dummy data).
+1. **Feature 1: WebGIS** — a WebGIS for visualizing small-scale health and social data.
+2. **Feature 2: GeoStories** — a Geostories feature for geocontextualizing and linking complex relationships.
+3. **Feature 3: Calendar & Prevention Information** — a map-based feature that makes it possible to present health promotion and prevention services in a bundled manner (dummy data).
 
 For more information about the research project, please visit [https://gesundequartiere.de/hagis/](https://gesundequartiere.de/hagis/).
 
