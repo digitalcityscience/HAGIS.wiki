@@ -10,7 +10,7 @@ To provide your own geodata, first obtain approval from the platform administrat
 1. Open the [WebGIS](https://gq2.dcs.hcu-hamburg.de/).
 2. Open the data catalogue on the left, labelled “Datenspeicher” in the German interface.
 3. Expand the relevant GeoServer section and select a dataset or layer group.
-4. Click "Add to map"/“Zur Karte hinzufügen” to add an individual layer, or “Gruppe zur Karte hinzufügen” to add a prepared group of layers.
+4. Click “Zur Karte hinzufügen” to add an individual layer, or “Gruppe zur Karte hinzufügen” to add a prepared group of layers.
 5. Review the result in the map. Add other datasets as needed to view different topics together.
 
 The instructions below use the German interface labels shown in the current screenshots. A language selector is available in the top-right corner.
