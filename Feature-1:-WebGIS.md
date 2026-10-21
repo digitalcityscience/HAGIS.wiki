@@ -16,7 +16,7 @@ To provide your own geodata, first obtain approval from the platform administrat
 The instructions below use the English interface labels. A language selector is available in the top-right corner.
 
 ## WebGIS interface
-<img width="1903" height="497" alt="image" src="https://github.com/user-attachments/assets/9b6c6636-8c7a-4ede-ac97-f31c2861a1d7" />
+<img width="1903" height="470" alt="image" src="https://github.com/user-attachments/assets/9b6c6636-8c7a-4ede-ac97-f31c2861a1d7" />
 
 _Figure 1: WebGIS Interface (Source: HAGIS Screenshot)_
 
